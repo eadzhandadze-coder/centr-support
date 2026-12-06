@@ -10,8 +10,9 @@ const admin=Number(process.env.ADMIN_CHAT_ID);
 const url=process.env.APP_URL || '';
 const live=!!token;
 if(live && (!Number.isSafeInteger(admin) || admin<=0 || !/^https:\/\//.test(url))) throw Error('Настройте ADMIN_CHAT_ID и HTTPS APP_URL в .env');
-await mkdir(join(root,'data'),{recursive:true});
-const store=new Store(process.env.DB_PATH || join(root,'data','support.sqlite'));
+const dbPath=process.env.DB_PATH || '/tmp/support.sqlite';
+await mkdir(dirname(dbPath),{recursive:true});
+const store=new Store(dbPath);
 const api=async(method,body)=>{
   const r=await fetch(`https://api.telegram.org/bot${token}/${method}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(40000)});
   const data=await r.json(); if(!data.ok) throw Object.assign(Error('Telegram API недоступен'),{permanent:[400,403].includes(data.error_code)});return data.result;

@@ -2,7 +2,7 @@ services:
   - type: web
     name: centr-support
     runtime: docker
-    plan: starter
+    plan: free
     healthCheckPath: /health
     envVars:
       - key: BOT_TOKEN
@@ -16,8 +16,4 @@ services:
       - key: PORT
         value: 3000
       - key: DB_PATH
-        value: /data/support.sqlite
-    disk:
-      name: centr-support-data
-      mountPath: /data
-      sizeGB: 1
+        value: /tmp/support.sqlite
