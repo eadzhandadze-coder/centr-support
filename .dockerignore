@@ -1,0 +1,13 @@
+.env
+.env.*
+data/*
+tests
+README.md
+RUNNING.md
+VERIFIED.md
+GLASS-UPDATE.md
+preview.html
+START.cmd
+START-LOCAL-LIVE.cmd
+.git
+.gitignore

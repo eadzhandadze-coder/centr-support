@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f6f8fc"><meta name="description" content="Помощь по учебной платформе: регистрация на сайте, подписка, тренажёр и печать. Без регистрации в боте."><title>На связи — помощь по платформе</title><link rel="stylesheet" href="/style.css?v=glass-20261204"><script src="https://telegram.org/js/telegram-web-app.js"></script><script type="module" src="/app.js"></script></head>
+<body>
+<svg class="sprite" aria-hidden="true"><defs>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-2 2V11.5a9.5 9.5 0 0 1 19 0Z"/><path d="M7 10h10M7 14h6"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8Zm0 0v5h5M8 12h8M8 16h6"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5C8 2 3 4 3 4v15s5-2 9 1c4-3 9-1 9-1V4s-5-2-9 1Zm0 0v15"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5Zm4 3v6c4 3 8 3 12 0v-6M22 8v8"/></symbol>
+<symbol id="i-time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="m21 3-7 18-3-8-8-3Zm0 0L11 13"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+</defs></svg>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#help" aria-label="Помощь по учебной платформе"><div class="brand-seal"><img src="/assets/emblem.webp" alt="Совушка — эмблема платформы"></div><div>Учебная платформа<span>Пространство поддержки</span></div></a>
+    <div class="side-label">НА СВЯЗИ</div>
+    <nav class="navigation" aria-label="Основные разделы">
+      <button data-tab="help" class="nav-item active"><svg><use href="#i-grid"/></svg><span>Центр помощи</span></button>
+      <button data-tab="chat" class="nav-item"><svg><use href="#i-chat"/></svg><span>Чат с поддержкой</span><span class="nav-plus">+</span></button>
+      <button data-tab="tickets" class="nav-item"><svg><use href="#i-file"/></svg><span>Мои обращения</span><span id="ticket-count" class="count">0</span></button>
+    </nav>
+    <div class="side-bottom"><div class="mini-book"><svg><use href="#i-book"/></svg></div><strong>Маленький вопрос.<br>Большой шаг вперёд.</strong><p>Вход, подписка, тренировки —<br>разберёмся вместе.</p><div class="side-rule"></div><span>Поддержка без регистрации</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span class="crumb">Учебная платформа <span>/</span> <b>Помощь</b></span><div class="profile"><span id="profile-name">Без регистрации</span><span class="avatar" id="avatar">?</span></div></header>
+    <main>
+      <div id="mode-banner" class="mode-banner" role="status">Демонстрация · сообщения сохраняются только на этом устройстве и не отправляются администратору</div>
+      <section id="help" class="page">
+        <div class="page-heading"><div><div class="eyebrow">ПОДДЕРЖКА УЧЕБНОЙ ПЛАТФОРМЫ</div><h1>Хорошо, что вы здесь.</h1></div><span class="small-pill"><svg><use href="#i-check"/></svg>Без регистрации</span></div>
+        <div class="hero">
+          <div class="hero-content"><span class="hero-label">МЕНЬШЕ СЛОЖНОСТЕЙ. БОЛЬШЕ ОТКРЫТИЙ.</span><h2>Любой вопрос —<br>уже начало решения.</h2><p>Как получить доступ, оформить подписку<br class="desktop-break"> или начать тренировку? Поможем разобраться.</p><div class="hero-actions"><button class="button light" data-action="new"><svg><use href="#i-chat"/></svg>Задать вопрос</button><button class="hero-secondary" data-guide="Регистрация на сайте">Я здесь впервые</button></div><div class="hero-note"><svg><use href="#i-check"/></svg>Никаких анкет и паролей в боте</div></div>
+          <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><span class="art-star star-one">✦</span><div class="answer-card"><div class="answer-top"><img src="/assets/emblem.webp" alt="Совушка"><div><strong>Всё станет понятнее</strong><span>Помощь по вашей программе</span></div><span class="answer-spark">✧</span></div><span class="answer-label">НАЧНЁМ С ГЛАВНОГО</span><h3>Как получить подписку?</h3><p>Запросите у администратора код для своего аккаунта и активируйте его на сайте.</p><button data-guide="Подписка" class="answer-button">Подробнее о подписке<svg><use href="#i-plus"/></svg></button></div></div>
+        </div>
+        <div class="section-title"><h2>С чего начнём?</h2><span>Выберите, что вас интересует</span></div>
+        <div class="topics">
+          <button class="topic" data-guide="Регистрация на сайте"><span class="topic-icon blue"><svg><use href="#i-book"/></svg></span><strong>Регистрация на сайте</strong><span>Как получить аккаунт и войти</span><span class="topic-link">Первый шаг на платформе</span></button>
+          <button class="topic" data-guide="Подписка"><span class="topic-icon violet"><svg><use href="#i-cap"/></svg></span><strong>Подписка и доступ</strong><span>Получение, активация и продление</span><span class="topic-link">Всё о кодах доступа</span></button>
+          <button class="topic" data-guide="Тренажёр"><span class="topic-icon amber"><svg><use href="#i-time"/></svg></span><strong>Работа с программой</strong><span>Тренировки, примеры и настройки</span><span class="topic-link">Разберёмся по шагам</span></button>
+        </div>
+        <div class="faq-heading" id="knowledge"><div><div class="eyebrow">ОТВЕТЫ ПОД РУКОЙ</div><h2>Возможно, вы хотели спросить</h2></div><label class="search"><svg><use href="#i-search"/></svg><input id="faq-search" type="search" placeholder="Например, подписка…" aria-label="Поиск по частым вопросам"></label></div>
+        <div id="faq-filters" class="faq-filters" aria-label="Темы вопросов"></div><div class="faq-meta"><span>Инструкции по учебной платформе</span><span id="faq-result-count" aria-live="polite"></span></div>
+        <div id="faq-list" class="faq-list"></div><div id="faq-empty" class="empty-search" hidden>Такого вопроса пока нет. Напишите нам — разберёмся вместе.</div>
+        <div class="help-footer"><span>Не нашли то, что искали?</span><button class="text-button" data-action="new">Написать в поддержку</button></div>
+      </section>
+      <section id="chat" class="page" hidden>
+        <div class="page-heading"><div><div class="eyebrow">ПОМОЖЕМ РАЗОБРАТЬСЯ</div><h1>Чат с поддержкой</h1></div><button class="button outline" data-action="new"><svg><use href="#i-plus"/></svg>Новый вопрос</button></div>
+        <div class="chat-card"><div class="chat-header"><span class="support-icon"><svg><use href="#i-chat"/></svg></span><div><strong>Поддержка платформы</strong><span id="chat-subtitle">Задайте вопрос — мы ответим здесь и в Telegram</span></div><span class="chat-badge">Без регистрации</span></div>
+          <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+          <form id="message-form"><div id="category-row"><label for="category">Тема обращения</label><select id="category"></select></div><label class="sr-only" for="message">Ваш вопрос</label><textarea id="message" placeholder="Расскажите, что хотите узнать или что не получается…" maxlength="2000" rows="3" required></textarea><div class="compose-bottom"><span><span id="char-count">0</span> / 2000</span><button id="send-button" class="button primary" type="submit">Отправить<svg><use href="#i-send"/></svg></button></div><p id="form-error" class="form-error" role="alert" hidden></p></form>
+        </div><p class="privacy-note">В обращении достаточно описать вопрос. Не отправляйте пароли и банковские реквизиты.</p>
+      </section>
+      <section id="tickets" class="page" hidden><div class="page-heading"><div><div class="eyebrow">ВСЁ В ОДНОМ МЕСТЕ</div><h1>Мои обращения</h1></div><button class="button primary" data-action="new"><svg><use href="#i-plus"/></svg>Задать вопрос</button></div><div id="tickets-list"></div></section>
+      <footer class="footer"><span>Учебная платформа · Поддержка</span><span>Здесь каждый вопрос важен.</span></footer>
+    </main>
+  </div>
+</div><div class="toast" id="toast" role="status" hidden></div>
+</body></html>
+

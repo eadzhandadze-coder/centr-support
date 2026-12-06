@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: centr-support
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_CHAT_ID
+        sync: false
+      - key: APP_URL
+        sync: false
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 3000
+      - key: DB_PATH
+        value: /data/support.sqlite
+    disk:
+      name: centr-support-data
+      mountPath: /data
+      sizeGB: 1
